@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>José Antônio Salgado Gomides — BI, Dados & Desenvolvimento Web</title>
+  <meta name="description" content="Portfólio e site pessoal de José Antônio Salgado Gomides. Estudante de Sistemas de Informação no IF Goiano (Campus Ceres) e profissional de Business Intelligence e Análise de Dados na CRV Industrial." />
+
+  <!-- Fontes do Google Fonts: Plus Jakarta Sans (títulos), Inter (texto); detalhes técnicos usam fonte do sistema -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f766e%27/%3E%3Ctext x=%2732%27 y=%2743%27 text-anchor=%27middle%27 font-family=%27system-ui,sans-serif%27 font-weight=%27700%27 font-size=%2732%27 fill=%27white%27%3EJA%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/theme-init.js"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <!-- Link de acessibilidade para navegação rápida via teclado -->
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <!-- ========================================================================
+       1. NAVEGAÇÃO FIXA MINIMALISTA
+       ======================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="brand" aria-label="José Antônio — Voltar ao início">
+        José Antônio<span class="brand__dot" aria-hidden="true">.</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#o-que-faco" class="nav-link">O que faço</a>
+        <a href="#trajetoria" class="nav-link">Trajetória</a>
+        <a href="#projetos" class="nav-link">Projetos</a>
+        <a href="#tecnologias" class="nav-link">Tecnologias</a>
+        <a href="#minha-vida" class="nav-link">Minha Vida</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle" hidden
+          aria-label="Alternar entre modo claro e escuro"
+          title="Alternar tema"
+        >
+          <!-- Ícone Lua (mostrado no modo claro) -->
+          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <!-- Ícone Sol (mostrado no modo escuro) -->
+          <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobileMenuToggle" hidden
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <svg id="menuIconOpen" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg id="menuIconClose" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: none;">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Mobile -->
+  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobile">
+    <a href="#sobre" class="nav-link">Sobre</a>
+    <a href="#o-que-faco" class="nav-link">O que faço</a>
+    <a href="#trajetoria" class="nav-link">Trajetória</a>
+    <a href="#projetos" class="nav-link">Projetos</a>
+    <a href="#tecnologias" class="nav-link">Tecnologias</a>
+        <a href="#minha-vida" class="nav-link">Minha Vida</a>
+    <a href="#contato" class="nav-link">Contato</a>
+  </nav>
+
+  <main id="conteudo-principal" tabindex="-1">
+    <!-- ======================================================================
+         2. HERO SECTION
+         ====================================================================== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-heading">
+      <div class="container hero__grid">
+        <div class="reveal">
+          <div class="location-pill">
+            <span class="location-pill__dot" aria-hidden="true"></span>
+            <span>Carmo do Rio Verde &amp; Ceres, GO</span>
+          </div>
+
+          <h1 class="hero__title" id="hero-heading">
+            Olá, eu sou <span>José Antônio Salgado Gomides</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            Estudante de Sistemas de Informação no IF Goiano (Campus Ceres) e profissional de TI atuando com Business Intelligence e Análise de Dados na CRV Industrial.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projetos" class="btn btn--primary">
+              Ver Projetos
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+
+            <a href="https://github.com/josegomides" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.26 5.67.42.36.79 1.07.79 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+              </svg>
+              GitHub
+            </a>
+
+            <a href="#contato" class="btn btn--ghost">
+              Falar Comigo
+            </a>
+          </div>
+        </div>
+
+        <!-- Card Lateral: Resumo profissional -->
+        <aside class="summary-card reveal" aria-label="Resumo profissional">
+          <div class="summary-card__header">
+            <span class="summary-card__title">Resumo profissional</span>
+            <span class="summary-card__status">Ativo em TI &amp; BI</span>
+          </div>
+
+          <dl class="summary-list">
+            <div class="summary-item">
+              <dt class="summary-item__label">Formação</dt>
+              <dd class="summary-item__value">Sistemas de Informação — IF Goiano Campus Ceres</dd>
+            </div>
+
+            <div class="summary-item">
+              <dt class="summary-item__label">Atuação</dt>
+              <dd class="summary-item__value">BI &amp; Análise de Dados — CRV Industrial</dd>
+            </div>
+
+            <div class="summary-item">
+              <dt class="summary-item__label">Foco Técnico</dt>
+              <dd class="summary-item__value">Power BI, DAX, HTML5, CSS3, JavaScript</dd>
+            </div>
+
+            <div class="summary-item">
+              <dt class="summary-item__label">Base</dt>
+              <dd class="summary-item__value">Vale do São Patrício, Goiás</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. SOBRE MIM & O QUE EU FAÇO
+         ====================================================================== -->
+    <section class="section section--alt" id="sobre" aria-labelledby="sobre-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Sobre Mim</span>
+          <h2 class="section-title" id="sobre-heading">Da base técnica em TI à inteligência de dados e produtos web</h2>
+        </div>
+
+        <div class="about-text reveal">
+          <p>
+            Minha caminhada na tecnologia começou na prática do chão de fábrica e do escritório corporativo. Comecei como Jovem Aprendiz na <strong>CRV Industrial</strong>, passei pela linha de frente do suporte técnico e infraestrutura, e hoje atuo diretamente com <strong>Business Intelligence e Análise de Dados</strong>, transformando bases operacionais e orçamentárias em indicadores claros para a tomada de decisão.
+          </p>
+          <p>
+            Em paralelo, curso o bacharelado em <strong>Sistemas de Informação no IF Goiano (Campus Ceres)</strong>, onde conecto a base acadêmica de engenharia de software e banco de dados com projetos práticos. Gosto de construir tanto painéis bem estruturados quanto aplicações web diretas ao ponto, fáceis de usar e simples de manter.
+          </p>
+        </div>
+
+        <div id="o-que-faco" class="pillars-grid">
+          <!-- Card 1 -->
+          <article class="pillar-card reveal">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Business Intelligence &amp; Dados</h3>
+            <p class="pillar-card__desc">
+              Modelagem de dados, fórmulas DAX, Excel avançado e dashboards gerenciais no Power BI para apoiar decisões no setor industrial.
+            </p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="pillar-card reveal">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Desenvolvimento Web &amp; Produtos</h3>
+            <p class="pillar-card__desc">
+              Interfaces limpas com HTML5 semântico, CSS3 e JavaScript puro, prototipação no Figma e foco em soluções simples de usar e manter.
+            </p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="pillar-card reveal">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Base em TI &amp; Suporte</h3>
+            <p class="pillar-card__desc">
+              Experiência prática com hardware, manutenção de equipamentos, redes, sistemas corporativos e resolução de problemas reais no dia a dia.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. TRAJETÓRIA & ESTUDOS
+         ====================================================================== -->
+    <section class="section" id="trajetoria" aria-labelledby="trajetoria-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Trajetória &amp; Estudos</span>
+          <h2 class="section-title" id="trajetoria-heading">Evolução profissional e formação acadêmica</h2>
+          <p class="section-desc">
+            Um resumo da minha jornada até aqui, unindo crescimento interno na área de tecnologia com a graduação em Sistemas de Informação.
+          </p>
+        </div>
+
+        <!-- Filtros da Linha do Tempo -->
+        <div class="filter-bar reveal" hidden role="group" aria-label="Filtrar linha do tempo">
+          <button type="button" class="filter-btn is-active" data-timeline-filter="all" aria-pressed="true">Tudo</button>
+          <button type="button" class="filter-btn" data-timeline-filter="carreira" aria-pressed="false">Carreira</button>
+          <button type="button" class="filter-btn" data-timeline-filter="formacao" aria-pressed="false">Formação</button>
+        </div>
+
+        <p class="filter-status sr-only" id="timelineStatus" role="status"></p>
+        <ol class="timeline" id="timelineList">
+          <li class="timeline-item reveal" data-category="carreira">
+            <div class="timeline-item__meta">
+              <span class="tag-pill tag-pill--career">Carreira</span>
+              <span class="timeline-item__period">Atual</span>
+            </div>
+            <h3 class="timeline-item__title">Business Intelligence &amp; Análise de Dados</h3>
+            <p class="timeline-item__org">CRV Industrial</p>
+            <p class="timeline-item__desc">
+              Desenvolvimento e manutenção de painéis gerenciais em Power BI, modelagem em DAX e análise de dados operacionais e orçamentários.
+            </p>
+          </li>
+
+          <li class="timeline-item reveal" data-category="formacao">
+            <div class="timeline-item__meta">
+              <span class="tag-pill tag-pill--edu">Formação</span>
+              <span class="timeline-item__period">Em andamento</span>
+            </div>
+            <h3 class="timeline-item__title">Bacharelado em Sistemas de Informação</h3>
+            <p class="timeline-item__org">IF Goiano — Campus Ceres</p>
+            <p class="timeline-item__desc">
+              Formação em desenvolvimento de software, banco de dados, engenharia de sistemas e projetos acadêmicos em equipe.
+            </p>
+          </li>
+
+          <li class="timeline-item reveal" data-category="carreira">
+            <div class="timeline-item__meta">
+              <span class="tag-pill tag-pill--career">Carreira</span>
+              <span class="timeline-item__period">Experiência anterior</span>
+            </div>
+            <h3 class="timeline-item__title">Suporte em TI</h3>
+            <p class="timeline-item__org">CRV Industrial</p>
+            <p class="timeline-item__desc">
+              Atendimento técnico a usuários, manutenção de computadores, configuração de sistemas e sustentação da infraestrutura de TI.
+            </p>
+          </li>
+
+          <li class="timeline-item reveal" data-category="carreira">
+            <div class="timeline-item__meta">
+              <span class="tag-pill tag-pill--career">Carreira</span>
+              <span class="timeline-item__period">Início da jornada</span>
+            </div>
+            <h3 class="timeline-item__title">Jovem Aprendiz em TI</h3>
+            <p class="timeline-item__org">CRV Industrial</p>
+            <p class="timeline-item__desc">
+              Porta de entrada na área de tecnologia dentro do ambiente industrial, construindo a base técnica e operacional.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. PROJETOS EM DESTAQUE
+         ====================================================================== -->
+    <section class="section section--alt" id="projetos" aria-labelledby="projetos-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Projetos em Destaque</span>
+          <h2 class="section-title" id="projetos-heading">O que venho construindo na prática</h2>
+          <p class="section-desc">
+            Seleção de projetos acadêmicos, entregas de dados e iniciativas de produto. Abra os detalhes de cada projeto para ver contexto, tecnologias e aprendizados.
+          </p>
+        </div>
+
+        <!-- Filtros de Projetos -->
+        <div class="filter-bar reveal" hidden role="group" aria-label="Filtrar projetos por área">
+          <button type="button" class="filter-btn is-active" data-project-filter="all" aria-pressed="true">Todos</button>
+          <button type="button" class="filter-btn" data-project-filter="web" aria-pressed="false">Web</button>
+          <button type="button" class="filter-btn" data-project-filter="dados" aria-pressed="false">Dados &amp; BI</button>
+          <button type="button" class="filter-btn" data-project-filter="produto" aria-pressed="false">Produto</button>
+        </div>
+
+        <!-- Grade de projetos: resumo e detalhes disponíveis no próprio HTML -->
+        <p class="filter-status sr-only" id="projectsStatus" role="status"></p>
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Projeto 1 -->
+          <article class="project-card reveal" data-project-category="web">
+            <div>
+              <div class="project-card__top">
+                <span class="project-card__category">Web</span>
+              </div>
+              <h3 class="project-card__title">Kanban Flow</h3>
+              <p class="project-card__desc">
+                Aplicação web inspirada no Trello para organização de tarefas e equipes acadêmicas, construída com HTML5, CSS3 e JavaScript puro no IF Goiano.
+              </p>
+              <div class="project-card__tech">
+                <span class="mini-chip">HTML5</span>
+                <span class="mini-chip">CSS3</span>
+                <span class="mini-chip">JavaScript</span>
+              </div>
+            </div>
+            <div class="project-card__footer">
+              <details class="project-details">
+                <summary class="project-detail-btn">Ver detalhes</summary>
+                <div class="project-expanded">
+                  <p class="modal__text">Aplicação web desenvolvida no contexto acadêmico do IF Goiano (Campus Ceres), inspirada na dinâmica visual do Trello. O objetivo foi criar um quadro leve e intuitivo para organizar entregas de disciplinas, etapas de desenvolvimento e divisão de responsabilidades entre membros da equipe, tudo sem depender de frameworks externos.</p>
+                  <h4 class="modal__label">Tecnologias utilizadas</h4>
+                  <ul class="badge-list"><li class="skill-badge">HTML5 Semântico</li><li class="skill-badge">CSS3 Moderno</li><li class="skill-badge">JavaScript Puro</li><li class="skill-badge">LocalStorage</li><li class="skill-badge">Drag &amp; Drop</li></ul>
+                  <h4 class="modal__label">Principais aprendizados</h4>
+                  <ul class="modal__list"><li>Manipulação organizada do DOM e gerenciamento de estado em JavaScript puro.</li><li>Estruturação de layout responsivo em colunas para desktop e telas menores.</li><li>Importância de uma interface limpa e sem atrito para incentivar o uso contínuo em equipes.</li></ul>
+                </div>
+              </details>
+              <button type="button" class="project-detail-btn" data-open-project="kanban-flow" hidden>Ver detalhes <span aria-hidden="true">&#8599;</span></button>
+            </div>
+          </article>
+
+          <!-- Projeto 2 -->
+          <article class="project-card reveal" data-project-category="dados">
+            <div>
+              <div class="project-card__top">
+                <span class="project-card__category">Dados &amp; BI</span>
+              </div>
+              <h3 class="project-card__title">Dashboards Industriais em Power BI</h3>
+              <p class="project-card__desc">
+                Modelos de dados em DAX e painéis gerenciais voltados ao acompanhamento de orçamentos e ciclos industriais de safra e entressafra.
+              </p>
+              <div class="project-card__tech">
+                <span class="mini-chip">Power BI</span>
+                <span class="mini-chip">DAX</span>
+                <span class="mini-chip">Modelagem</span>
+              </div>
+            </div>
+            <div class="project-card__footer">
+              <details class="project-details">
+                <summary class="project-detail-btn">Ver detalhes</summary>
+                <div class="project-expanded">
+                  <p class="modal__text">Conjunto de modelos analíticos e painéis gerenciais voltados à rotina da indústria, acompanhando execução orçamentária, custos operacionais e variações naturais entre os ciclos de safra e entressafra. O foco está em entregar leituras confiáveis, padronizadas e rápidas para gestores e áreas operacionais.</p>
+                  <h4 class="modal__label">Tecnologias utilizadas</h4>
+                  <ul class="badge-list"><li class="skill-badge">Power BI</li><li class="skill-badge">DAX</li><li class="skill-badge">Modelagem Estrela</li><li class="skill-badge">Excel Avançado</li><li class="skill-badge">ETL / Power Query</li></ul>
+                  <h4 class="modal__label">Principais aprendizados</h4>
+                  <ul class="modal__list"><li>Modelagem dimensional bem planejada simplifica medidas DAX e melhora a performance dos relatórios.</li><li>Entender a regra de negócio da safra e entressafra é tão essencial quanto dominar a ferramenta.</li><li>Hierarquia visual limpa reduz o tempo necessário para o gestor encontrar desvios e agir.</li></ul>
+                </div>
+              </details>
+              <button type="button" class="project-detail-btn" data-open-project="dashboards-bi" hidden>Ver detalhes <span aria-hidden="true">&#8599;</span></button>
+            </div>
+          </article>
+
+          <!-- Projeto 3 -->
+          <article class="project-card reveal" data-project-category="produto">
+            <div>
+              <div class="project-card__top">
+                <span class="project-card__category">Produto</span>
+              </div>
+              <h3 class="project-card__title">CompareAqui</h3>
+              <p class="project-card__desc">
+                Protótipo de aplicativo mobile (Figma e React) focado na comparação de preços de supermercados da região de Ceres, Rialma e Uruana.
+              </p>
+              <div class="project-card__tech">
+                <span class="mini-chip">Figma</span>
+                <span class="mini-chip">React</span>
+                <span class="mini-chip">UX/Produto</span>
+              </div>
+            </div>
+            <div class="project-card__footer">
+              <details class="project-details">
+                <summary class="project-detail-btn">Ver detalhes</summary>
+                <div class="project-expanded">
+                  <p class="modal__text">Protótipo de aplicativo mobile idealizado para ajudar moradores de Ceres, Rialma e Uruana a comparar preços de itens de supermercado antes de sair de casa. O projeto envolveu definição de fluxos no Figma e validação de componentes de interface em React, pensando em praticidade para o consumidor local.</p>
+                  <h4 class="modal__label">Tecnologias utilizadas</h4>
+                  <ul class="badge-list"><li class="skill-badge">Figma</li><li class="skill-badge">React</li><li class="skill-badge">Prototipação Mobile</li><li class="skill-badge">UX Research</li><li class="skill-badge">Arquitetura de Produto</li></ul>
+                  <h4 class="modal__label">Principais aprendizados</h4>
+                  <ul class="modal__list"><li>Desenhar primeiro o fluxo real do usuário economiza muito retrabalho na fase de código.</li><li>Soluções focadas em dores regionais exigem simplicidade na busca e cadastro rápido de preços.</li><li>Equilíbrio entre estética agradável e clareza na comparação numérica em telas pequenas.</li></ul>
+                </div>
+              </details>
+              <button type="button" class="project-detail-btn" data-open-project="compareaqui" hidden>Ver detalhes <span aria-hidden="true">&#8599;</span></button>
+            </div>
+          </article>
+
+          <!-- Projeto 4 -->
+          <article class="project-card reveal" data-project-category="web">
+            <div>
+              <div class="project-card__top">
+                <span class="project-card__category">Web</span>
+              </div>
+              <h3 class="project-card__title">Sistema de Agendamento — Clínica de Estética</h3>
+              <p class="project-card__desc">
+                Site responsivo desenvolvido para agendamentos rápidos com integração direta ao WhatsApp.
+              </p>
+              <div class="project-card__tech">
+                <span class="mini-chip">HTML5</span>
+                <span class="mini-chip">CSS3</span>
+                <span class="mini-chip">WhatsApp</span>
+              </div>
+            </div>
+            <div class="project-card__footer">
+              <details class="project-details">
+                <summary class="project-detail-btn">Ver detalhes</summary>
+                <div class="project-expanded">
+                  <p class="modal__text">Site institucional e fluxo rápido de agendamento criado para uma clínica de estética. A proposta foi eliminar barreiras para a cliente escolher o procedimento e o horário de preferência, encaminhando automaticamente uma mensagem organizada diretamente para o WhatsApp da clínica.</p>
+                  <h4 class="modal__label">Tecnologias utilizadas</h4>
+                  <ul class="badge-list"><li class="skill-badge">HTML5</li><li class="skill-badge">CSS3 Responsivo</li><li class="skill-badge">JavaScript</li><li class="skill-badge">Integração WhatsApp</li></ul>
+                  <h4 class="modal__label">Principais aprendizados</h4>
+                  <ul class="modal__list"><li>Priorização total da experiência mobile, onde ocorre a maior parte dos acessos de clientes finais.</li><li>Uso de integrações simples e pragmáticas (WhatsApp) para gerar valor imediato para pequenos negócios.</li><li>Atenção a contraste, tipografia acolhedora e clareza nas chamadas para ação.</li></ul>
+                </div>
+              </details>
+              <button type="button" class="project-detail-btn" data-open-project="agendamento-estetica" hidden>Ver detalhes <span aria-hidden="true">&#8599;</span></button>
+            </div>
+          </article>
+
+          <!-- Projeto 5 -->
+          <article class="project-card reveal" data-project-category="produto">
+            <div>
+              <div class="project-card__top">
+                <span class="project-card__category">Produto</span>
+              </div>
+              <h3 class="project-card__title">MVP de Software para Cooperativas</h3>
+              <p class="project-card__desc">
+                Prototipação e apresentação de um MVP validado junto ao Sicoob para desenvolvimento e testes piloto.
+              </p>
+              <div class="project-card__tech">
+                <span class="mini-chip">MVP</span>
+                <span class="mini-chip">Prototipação</span>
+                <span class="mini-chip">Validação</span>
+              </div>
+            </div>
+            <div class="project-card__footer">
+              <details class="project-details">
+                <summary class="project-detail-btn">Ver detalhes</summary>
+                <div class="project-expanded">
+                  <p class="modal__text">Iniciativa de concepção, prototipação e apresentação de um Produto Mínimo Viável (MVP) voltado a necessidades do ecossistema cooperativo. A proposta passou por apresentação e validação junto ao Sicoob, estruturando o escopo inicial para desenvolvimento e condução de testes piloto.</p>
+                  <h4 class="modal__label">Tecnologias utilizadas</h4>
+                  <ul class="badge-list"><li class="skill-badge">Descoberta de Produto</li><li class="skill-badge">Prototipação</li><li class="skill-badge">MVP</li><li class="skill-badge">Pitch &amp; Validação</li><li class="skill-badge">Requisitos</li></ul>
+                  <h4 class="modal__label">Principais aprendizados</h4>
+                  <ul class="modal__list"><li>Como traduzir demandas de stakeholders em um escopo enxuto, viável e testável.</li><li>Comunicação objetiva na apresentação de valor de negócio além dos aspectos puramente técnicos.</li><li>Importância de validar hipóteses cedo antes de investir esforço em funcionalidades secundárias.</li></ul>
+                </div>
+              </details>
+              <button type="button" class="project-detail-btn" data-open-project="mvp-cooperativas" hidden>Ver detalhes <span aria-hidden="true">&#8599;</span></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. FERRAMENTAS & TECNOLOGIAS
+         ====================================================================== -->
+    <section class="section" id="tecnologias" aria-labelledby="tecnologias-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Ferramentas &amp; Tecnologias</span>
+          <h2 class="section-title" id="tecnologias-heading">Stack que uso no dia a dia</h2>
+          <p class="section-desc">
+            Ferramentas que aplico entre o ambiente de dados corporativo, projetos acadêmicos e experimentos pessoais.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Bloco 1: Dados & BI -->
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+              Dados &amp; BI
+            </h3>
+            <ul class="badge-list">
+              <li class="skill-badge">Power BI</li>
+              <li class="skill-badge">DAX</li>
+              <li class="skill-badge">Excel Avançado</li>
+              <li class="skill-badge">Análise de Dados</li>
+              <li class="skill-badge">Modelagem de Dados</li>
+            </ul>
+          </div>
+
+          <!-- Bloco 2: Desenvolvimento -->
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+              Desenvolvimento
+            </h3>
+            <ul class="badge-list">
+              <li class="skill-badge">HTML5</li>
+              <li class="skill-badge">CSS3</li>
+              <li class="skill-badge">JavaScript</li>
+              <li class="skill-badge">Git</li>
+              <li class="skill-badge">GitHub</li>
+              <li class="skill-badge">Figma</li>
+              <li class="skill-badge">Docker</li>
+            </ul>
+          </div>
+
+          <!-- Bloco 3: Ambiente & Prática -->
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+              </svg>
+              Ambiente &amp; Prática
+            </h3>
+            <ul class="badge-list">
+              <li class="skill-badge">VS Code</li>
+              <li class="skill-badge">Suporte em TI</li>
+              <li class="skill-badge">Infraestrutura</li>
+              <li class="skill-badge">Automação &amp; ESP32</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. ALÉM DO CÓDIGO — MINHA VIDA
+         ====================================================================== -->
+    <section class="section section--alt" id="minha-vida" aria-labelledby="vida-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Além do Código</span>
+          <h2 class="section-title" id="vida-heading">Minha Vida</h2>
+          <p class="section-desc">
+            Nem só de dashboards, código e provas vive a rotina. Um pouco sobre o dia a dia fora do expediente e das aulas.
+          </p>
+        </div>
+
+        <div class="life-grid">
+          <!-- Card 1: Rotina em Goiás -->
+          <article class="life-card reveal">
+            <div class="life-card__head">
+              <div class="life-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <h3 class="life-card__title">Rotina em Goiás</h3>
+            </div>
+            <p class="life-card__text">
+              Morando em Carmo do Rio Verde e vivendo a rotina diária de ir para Ceres estudar no IF Goiano, equilibrando trabalho, faculdade e projetos pessoais.
+            </p>
+          </article>
+
+          <!-- Card 2: Família & Casa -->
+          <article class="life-card reveal">
+            <div class="life-card__head">
+              <div class="life-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                  <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+              </div>
+              <h3 class="life-card__title">Família &amp; Casa</h3>
+            </div>
+            <p class="life-card__text">
+              Vivendo uma nova fase a dois em casa, dividindo a rotina com a esposa e com uma filhotinha cheia de energia que exige atenção redobrada (especialmente perto de cabos e carregadores).
+            </p>
+          </article>
+
+          <!-- Card 3: Games nas Horas Vagas -->
+          <article class="life-card reveal">
+            <div class="life-card__head">
+              <div class="life-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="6" y1="12" x2="10" y2="12"></line>
+                  <line x1="8" y1="10" x2="8" y2="14"></line>
+                  <line x1="15" y1="13" x2="15.01" y2="13"></line>
+                  <line x1="18" y1="11" x2="18.01" y2="11"></line>
+                  <rect x="2" y="6" width="20" height="12" rx="4"></rect>
+                </svg>
+              </div>
+              <h3 class="life-card__title">Games nas Horas Vagas</h3>
+            </div>
+            <p class="life-card__text">
+              Para relaxar depois do expediente e das aulas, partidas de eFootball, títulos na nuvem via Xbox Cloud Gaming e espaço reservado para o clássico PlayStation 3.
+            </p>
+          </article>
+
+          <!-- Card 4: Curiosidade Técnica -->
+          <article class="life-card reveal">
+            <div class="life-card__head">
+              <div class="life-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                  <line x1="20" y1="9" x2="23" y2="9"></line>
+                  <line x1="20" y1="14" x2="23" y2="14"></line>
+                  <line x1="1" y1="9" x2="4" y2="9"></line>
+                  <line x1="1" y1="14" x2="4" y2="14"></line>
+                </svg>
+              </div>
+              <h3 class="life-card__title">Curiosidade Técnica</h3>
+            </div>
+            <p class="life-card__text">
+              Gosto por colocar a mão na massa, testar novas ideias de aplicativos, explorar protótipos com microcontroladores (ESP32) e resolver problemas técnicos do dia a dia.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         8. CONTATO
+         ====================================================================== -->
+    <section class="section" id="contato" aria-labelledby="contato-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contato</span>
+          <h2 class="section-title" id="contato-heading">Vamos conversar</h2>
+          <p class="section-desc">
+            Seja para trocar uma ideia sobre BI, desenvolvimento web, faculdade ou algum projeto, fique à vontade para mandar uma mensagem.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Canais Diretos -->
+          <div class="contact-links reveal">
+            <a href="https://github.com/josegomides" target="_blank" rel="noopener noreferrer" class="contact-card contact-card--link">
+              <div class="contact-card__left">
+                <div class="contact-card__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.26 5.67.42.36.79 1.07.79 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-card__label">GitHub</span>
+                  <span class="contact-card__value">github.com/josegomides</span>
+                </div>
+              </div>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+
+            <div class="contact-card">
+              <a href="mailto:jose1987gomides@gmail.com" class="contact-card__left" style="flex: 1;">
+                <div class="contact-card__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-card__label">E-mail</span>
+                  <span class="contact-card__value">jose1987gomides@gmail.com</span>
+                </div>
+              </a>
+              <button type="button" class="icon-btn" id="copyEmailBtn" hidden aria-label="Copiar endereço de e-mail" title="Copiar e-mail">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card__left">
+                <div class="contact-card__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-card__label">Localização</span>
+                  <span class="contact-card__value">Carmo do Rio Verde, Goiás</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulário de Contato com Prévia Organizada -->
+          <div class="form-panel reveal">
+            <p class="form-note" id="contactHelp">Prepare uma mensagem e abra seu aplicativo de e-mail. Nada é enviado automaticamente por este site.</p>
+            <form id="contactForm" novalidate method="post" aria-describedby="contactHelp" hidden>
+              <fieldset id="contactFields" disabled>
+              <div class="form-group" id="groupNome">
+                <label class="form-label" for="inputNome">Seu nome</label>
+                <input
+                  type="text"
+                  id="inputNome" maxlength="100" aria-describedby="errorNome"
+                  name="nome"
+                  class="form-input"
+                  placeholder="Ex.: Maria Oliveira"
+                  autocomplete="name"
+                  required
+                />
+                <span class="form-error" id="errorNome">Por favor, informe o seu nome.</span>
+              </div>
+
+              <div class="form-group" id="groupAssunto">
+                <label class="form-label" for="inputAssunto">Assunto</label>
+                <input
+                  type="text"
+                  id="inputAssunto" maxlength="150" aria-describedby="errorAssunto"
+                  name="assunto"
+                  class="form-input"
+                  placeholder="Ex.: Projeto web, Power BI ou conversa sobre TI"
+                  required
+                />
+                <span class="form-error" id="errorAssunto">Por favor, informe o assunto da mensagem.</span>
+              </div>
+
+              <div class="form-group" id="groupMensagem">
+                <label class="form-label" for="inputMensagem">Mensagem</label>
+                <textarea
+                  id="inputMensagem" maxlength="1500" aria-describedby="errorMensagem"
+                  name="mensagem"
+                  class="form-textarea"
+                  placeholder="Escreva aqui os detalhes do que você gostaria de conversar..."
+                  required
+                ></textarea>
+                <span class="form-error" id="errorMensagem">Por favor, escreva sua mensagem antes de continuar.</span>
+              </div>
+
+              <button type="submit" class="btn btn--primary" style="width: 100%;">
+                Preparar Mensagem
+              </button>
+              </fieldset>
+            </form>
+            <p id="contactFallback" class="form-note">Use o endereço de e-mail ao lado para entrar em contato.</p>
+
+            <!-- Prévia Gerada Dinamicamente -->
+            <div class="message-preview" id="messagePreview" hidden>
+              <div class="message-preview__head">
+                <span class="message-preview__title">Prévia da mensagem</span>
+                <button type="button" class="btn btn--ghost btn--sm" id="clearPreviewBtn">Limpar formulário</button>
+              </div>
+              <p id="mailtoHint" class="form-note" hidden>Mensagem longa: copie o texto e cole no seu aplicativo de e-mail.</p>
+              <pre class="message-preview__box" id="previewContent"></pre>
+              <div class="message-preview__actions">
+                <a id="mailtoLink" class="btn btn--primary btn--sm">
+                  Abrir no cliente de e-mail
+                </a>
+                <button type="button" id="copyMessageBtn" class="btn btn--secondary btn--sm">
+                  Copiar mensagem
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       RODAPÉ
+       ======================================================================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">
+        &copy; 2026 José Antônio Salgado Gomides — Feito com HTML5, CSS3 e JavaScript.
+      </p>
+      <a href="#inicio" class="footer__top" aria-label="Voltar ao topo da página">
+        Voltar ao topo
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="12" y1="19" x2="12" y2="5"></line>
+          <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       MODAL DE DETALHES DOS PROJETOS
+       ======================================================================== -->
+  <dialog class="modal-dialog" id="projectModal" aria-labelledby="modalTitle">
+    <div class="modal__header">
+      <div>
+        <span class="project-card__category" id="modalCategory"></span>
+        <h2 class="modal__title" id="modalTitle" tabindex="-1"></h2>
+      </div>
+      <button type="button" class="icon-btn" id="closeModalBtn" aria-label="Fechar detalhes" autofocus>×</button>
+    </div>
+    <div id="modalContent"></div>
+    <div class="modal__footer">
+      <button type="button" class="btn btn--secondary btn--sm" id="closeModalFooterBtn">Fechar</button>
+    </div>
+  </dialog>
+
+  <!-- ========================================================================
+       TOAST DE FEEDBACK VISUAL
+       ======================================================================== -->
+  <div id="liveStatus" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+  <div class="toast" id="toast" aria-hidden="true">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12"></polyline>
+    </svg>
+    <span id="toastText">Ação concluída.</span>
+  </div>
+
+</body>
+</html>
